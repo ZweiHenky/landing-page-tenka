@@ -7,3 +7,4 @@ Sitemap: https://tenka.studio/sitemap-index.xml
 Disallow: /liga/
 Disallow: /equipo/
 Disallow: /arbitro
+Disallow: /admin

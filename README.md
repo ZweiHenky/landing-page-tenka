@@ -6,6 +6,11 @@ Landing page para **Tenka** — plataforma de gestión de ligas deportivas.
 **Instalación:** `npm install`
 **Desarrollo:** `npm run dev`
 
+## Panel privado
+
+El panel de consulta vive en `/admin`, con login de Google y datos reales del backend. Incluye resumen, directorios paginados, cobertura verificada, colas y catálogos.
+Configuración de acceso, dominios, OAuth y pruebas: [ADMIN-DASHBOARD.md](./ADMIN-DASHBOARD.md).
+
 ## Stack
 
 | Capa | Tecnología |

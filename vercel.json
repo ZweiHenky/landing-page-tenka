@@ -1,5 +1,11 @@
 {
   "framework": "astro",
+  "headers": [
+    { "source": "/admin", "headers": [
+      { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" },
+      { "key": "Cache-Control", "value": "private, no-store" }
+    ] }
+  ],
   "rewrites": [
     { "source": "/.well-known/assetlinks.json", "destination": "/assetlinks.json" },
     { "source": "/liga/:path*", "destination": "/liga" },

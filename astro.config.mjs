@@ -14,6 +14,7 @@ export default defineConfig({
     sitemap({
       filter: (page) =>
         !page.includes("/404") &&
+        !page.includes("/admin") &&
         !page.includes("/liga") &&
         !page.includes("/equipo") &&
         !page.includes("/arbitro") &&
